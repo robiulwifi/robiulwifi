@@ -1,0 +1,907 @@
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <title>Robiul Wi-Fi - High Speed Internet Service Provider</title>
+    <link rel="icon" href="robiulwifi.jpg" type="image/gif" sizes="24x24">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Robiul Wi-Fi : Largest Internet Service Provider(ISP)">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Robiul Wi-Fi : Largest Internet Service Provider(ISP)">
+    <meta property="og:description" content=": Largest Internet Service Provider(ISP)">
+    <meta property="og:url" content="https://robiulwifi.com/">
+    <meta property="og:site_name" content="Robiul Wi-Fi (RWF)">
+    <meta name="author" content="rAKIB AHMED">
+    <meta name="google-adsense-account" content="ca-pub-6900366160919734">
+    <meta name="msvalidate.01" content="3A89D0A7CD2A39AF59631E2404BB9478">
+    <meta name="google-site-verification" content="U6RVSeipRIkn3htq_OCsB_8PlxBSWVjKDM61xhUFFGY"> 
+    <null></null><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=UA-244903144-1&amp;cx=c&amp;gtm=4e5af1"></script><script async="" src="https://scripts.clarity.ms/0.8.35/clarity.js"></script><script async="" src="https://www.clarity.ms/tag/dzp0yij0os?ref=bwt"></script><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(d.body),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-PQ3M9P3');</script>
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-KB02QEZHPR"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-KB02QEZHPR');
+    </script> 
+    <script> (function(c,l,a,r,i,t,y){ c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)}; t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt"; y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y); })(window, document, "clarity", "script", "dzp0yij0os");
+    </script> 
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa; /* Light blue-gray background */
+        }
+        /* Custom CSS for the slider */
+        .slider-container {
+            width: 100%;
+            height: 60vh; /* Set a fixed height for the slider */
+            min-height: 400px;
+            overflow: hidden;
+            position: relative;
+        } 
+        .slide {
+            opacity: 0;
+            transition: opacity 0.75s ease-in-out;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        } 
+        .slide.active {
+            opacity: 1;
+        } 
+        .slide-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensure the image covers the entire slide area */
+        }
+        /* Your existing CSS animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        .animate-fade-in-delay {
+            animation: fadeIn 1s ease-out 0.5s forwards;
+            opacity: 0;
+        }
+        .animate-slide-up {
+            animation: slideUp 0.8s ease-out 1s forwards;
+            opacity: 0;
+        } 
+        /* Style for the scroll-to-top button */
+        .scroll-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            display: none; /* Initially hidden */
+            transition: all 0.3s ease-in-out;
+            z-index: 1000;
+        }
+        .scroll-to-top.show {
+            display: block;
+        }
+		
+		
+		
+	        /* নতুন পপআপ নোটিশের জন্য স্টাইল */
+        .popup-notice {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            display: none; /* প্রাথমিকভাবে লুকানো */
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+        }
+        .popup-notice.show {
+            display: flex;
+        }
+        .popup-content {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+            position: relative;
+            max-width: 90%;
+            /* এখানে পপআপের আকার পরিবর্তন করা হয়েছে */
+            width: 90%;
+            max-width: 500px;
+            overflow-y: auto;
+            text-align: center;
+            animation: fadeIn 0.5s ease-out;
+        }
+        .close-popup {
+            position: absolute;
+            top: 0.5rem;
+            right: 0.5rem;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #ef4444; /* বন্ধ বাটনের জন্য লাল রঙ */
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width: 640px){.container{max-width:640px}}@media (min-width: 768px){.container{max-width:768px}}@media (min-width: 1024px){.container{max-width:1024px}}@media (min-width: 1280px){.container{max-width:1280px}}@media (min-width: 1536px){.container{max-width:1536px}}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.bottom-4{bottom:1rem}.left-0{left:0px}.left-1\/2{left:50%}.left-4{left:1rem}.right-0{right:0px}.right-4{right:1rem}.top-0{top:0px}.top-1\/2{top:50%}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-4{margin-top:1rem;margin-bottom:1rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mr-2{margin-right:0.5rem}.mr-3{margin-right:0.75rem}.mr-4{margin-right:1rem}.mt-12{margin-top:3rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-12{height:3rem}.h-3{height:0.75rem}.h-6{height:1.5rem}.w-12{width:3rem}.w-3{width:0.75rem}.w-48{width:12rem}.w-6{width:1.5rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-full{max-width:100%}.flex-grow{flex-grow:1}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-0{--tw-rotate:0deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-10{gap:2.5rem}.gap-8{gap:2rem}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-8 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(2rem * var(--tw-space-x-reverse));margin-left:calc(2rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-700{--tw-border-opacity:1;border-color:rgb(55 65 81 / var(--tw-border-opacity, 1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-gray-400{--tw-bg-opacity:1;background-color:rgb(156 163 175 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-yellow-400{--tw-bg-opacity:1;background-color:rgb(250 204 21 / var(--tw-bg-opacity, 1))}.bg-opacity-50{--tw-bg-opacity:0.5}.p-2{padding:0.5rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.p-3{padding:0.75rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-4{padding-bottom:1rem}.pt-24{padding-top:6rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-6xl{font-size:3.75rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-normal{font-weight:400}.font-semibold{font-weight:600}.italic{font-style:italic}.not-italic{font-style:normal}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.text-blue-100{--tw-text-opacity:1;color:rgb(219 234 254 / var(--tw-text-opacity, 1))}.text-blue-200{--tw-text-opacity:1;color:rgb(191 219 254 / var(--tw-text-opacity, 1))}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-green-500{--tw-text-opacity:1;color:rgb(34 197 94 / var(--tw-text-opacity, 1))}.text-green-700{--tw-text-opacity:1;color:rgb(21 128 61 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-500{--tw-text-opacity:1;color:rgb(234 179 8 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.opacity-0{opacity:0}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.ease-in-out{transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1)}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-blue-100:hover{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-100:hover{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-200:hover{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.hover\:text-blue-400:hover{--tw-text-opacity:1;color:rgb(96 165 250 / var(--tw-text-opacity, 1))}.hover\:text-blue-600:hover{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.hover\:text-gray-700:hover{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.hover\:shadow-xl:hover{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:text-gray-700:focus{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width: 640px){.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}@media (min-width: 768px){.md\:block{display:block}.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:justify-start{justify-content:flex-start}.md\:text-left{text-align:left}.md\:text-5xl{font-size:3rem;line-height:1}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}@media (min-width: 1280px){.xl\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
+<body> 
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQ3M9P3" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <header class="fixed w-full z-50 top-0 bg-white shadow-lg">
+        <div id="topbar" class="bg-gray-800 text-white py-2">
+            <div class="container mx-auto px-4 flex items-center justify-between">
+                <div class="flex-grow flex items-center">
+                    <marquee class="font-bold text-sm text-center w-full">
+                        নিরবিচ্ছিন্ন সেবা ইন্টারনেট পেতে অনুগ্রহ করে মেয়াদ শেষ হওয়ার পূর্বে আপনার ইন্টারনেট বিল রিচার্জ করুন। Robiul Wi-Fi
+                    </marquee>
+                </div>
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="tel:09639161271" class="text-sm text-gray-300 hover:text-blue-400 transition-colors duration-300 flex items-center"><i class="fas fa-phone mr-2"></i>01763336550</a>
+                    <a href="tel:01722515359" class="text-sm text-gray-300 hover:text-blue-400 transition-colors duration-300 flex items-center"><i class="fas fa-phone mr-2"></i>01767474733</a>
+                    <a href="tel:01334925522" class="text-sm text-gray-300 hover:text-blue-400 transition-colors duration-300 flex items-center"><i class="fas fa-phone mr-2"></i>01750784566</a>
+                    <a href="mailto:support@robiulwifi.com" class="text-sm text-gray-300 hover:text-blue-400 transition-colors duration-300 flex items-center"><i class="fas fa-envelope mr-2"></i>Support</a>
+                    <a href="loading" class="text-sm text-gray-300 hover:text-blue-400 transition-colors duration-300 flex items-center"><i class="fas fa-file-alt mr-2"></i>BTRC Approved Tarrif</a>
+                </div>
+            </div>
+        </div> 
+        <nav class="bg-white shadow-lg w-full">
+            <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+                <a href="/" class="flex items-center space-x-2">
+                    <img src="robiulwifi.jpg" alt="Robiul Wi-Fi Logo" style="width: 130px; height: 70px;">
+                   <!-- <span class="text-2xl font-bold text-gray-800">Robiul Wi-Fi</span>
+  -->              </a> 
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-gray-500 hover:text-gray-700 focus:outline-none focus:text-gray-700 p-2 rounded-md">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                    </button>
+                </div> 
+                <div class="hidden md:flex flex-grow justify-center items-center space-x-8">
+                    <a href="/" class="text-blue-600 font-bold transition-colors duration-300">Home</a>
+                    <a href="about.html" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">About</a>
+                    <a href="services.html" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">Services</a>
+                    <a href="package.html" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">Package</a>
+                    <a href="paybill.html" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">Pay Bill</a>
+                    <a href="bdixsite.html" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">Bdix Sites</a>
+                    <div class="relative group">
+                        <a href="#" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">Customer Corner</a>
+                        <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 ease-in-out">
+                            <a href="https://care.nahidnet.com/customer/login" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Selfcare</a>
+                            <a href="https://www.speedtest.net/" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Speed Test</a>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">Contact</a>
+                </div> 
+                <div class="hidden md:block">
+                    <a href="https://care.nahidnet.com/customer/login" class="bg-blue-600 text-white font-bold py-2 px-6 rounded-full shadow-lg hover:bg-blue-700 transition-colors duration-300">
+                        <i class="fas fa-user mr-2"></i> Portal                 </a>
+                </div>
+            </div> 
+            <div id="mobile-menu" class="hidden md:hidden bg-white shadow-inner pb-4">
+                <a href="/" class="block px-4 py-2 text-blue-600 font-bold hover:bg-blue-100 border-b border-gray-200">Home</a>
+                <a href="about.html" class="block px-4 py-2 text-gray-800 hover:bg-blue-100 border-b border-gray-200">About</a>
+                <a href="services.html" class="block px-4 py-2 text-gray-800 hover:bg-blue-100 border-b border-gray-200">Services</a>
+                <a href="package.html" class="block px-4 py-2 text-gray-800 hover:bg-blue-100 border-b border-gray-200">Package</a>
+                <a href="paybill.html" class="block px-4 py-2 text-gray-800 hover:bg-blue-100 border-b border-gray-200">Pay Bill</a>
+                <a href="bdixsite.html" class="block px-4 py-2 text-gray-800 hover:bg-blue-100 border-b border-gray-200">Bdix Sites</a>
+                <a href="https://care.nahidnet.com/customer/login/" class="block px-4 py-2 text-gray-800 hover:bg-blue-100 border-b border-gray-200">Selfcare</a>
+                <a href="https://www.speedtest.net/" class="block px-4 py-2 text-gray-800 hover:bg-blue-100 border-b border-gray-200">Speed Test</a>
+                <a href="contact.html" class="block px-4 py-2 text-gray-600 hover:bg-blue-100 border-b border-gray-200">Contact</a>
+                <div class="px-4 py-2 mt-2">
+                    <a href="https://care.nahidnet.com/customer/login/" class="block text-center bg-blue-600 text-white font-bold py-2 px-4 rounded-full shadow-lg hover:bg-blue-700 transition-colors duration-300">
+                        <i class="fas fa-user mr-2"></i> Pay Now
+                    </a>
+                </div>
+				
+
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-24">
+        <div class="relative w-full overflow-hidden shadow-xl rounded-lg mx-auto max-w-full">
+            <div class="slider-container">
+                <div class="slide">
+                    <img src="images/slider/1.jpg" alt="Slide 1" class="slide-image">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4">
+                        <h2 class="text-white text-3xl md:text-5xl font-bold text-center">Fast and Reliable Internet</h2>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="images/slider/2.jpg" alt="Slide 2" class="slide-image">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4">
+                        <h2 class="text-white text-3xl md:text-5xl font-bold text-center">24/7 Customer Support</h2>
+                    </div>
+                </div>
+
+                <div class="slide active">
+                    <img src="images/slider/3.jpg" alt="Slide 3" class="slide-image">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4">
+                        <h2 class="text-white text-3xl md:text-5xl font-bold text-center">Unlimited Bandwidth for All</h2>
+                    </div>
+                </div>
+                
+                <div class="slide">
+                    <img src="images/slider/4.jpg" alt="Slide 4" class="slide-image">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4">
+                        <h2 class="text-white text-3xl md:text-5xl font-bold text-center">Dedicated Business Solutions</h2>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="images/slider/5.jpg" alt="Slide 5" class="slide-image">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4">
+                        <h2 class="text-white text-3xl md:text-5xl font-bold text-center">Affordable Home Packages</h2>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="images/slider/6.jpg" alt="Slide 6" class="slide-image">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4">
+                        <h2 class="text-white text-3xl md:text-5xl font-bold text-center">Seamless Online Gaming</h2>
+                    </div>
+                </div>
+            </div>
+
+            <button id="prevBtn" class="absolute top-1/2 left-4 transform -translate-y-1/2 bg-white text-gray-800 p-2 rounded-full shadow-lg hover:bg-gray-200 transition-colors duration-300 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                </svg>
+            </button>
+
+            <button id="nextBtn" class="absolute top-1/2 right-4 transform -translate-y-1/2 bg-white text-gray-800 p-2 rounded-full shadow-lg hover:bg-gray-200 transition-colors duration-300 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                </svg>
+            </button>
+
+            <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2">
+                <span class="dot w-3 h-3 rounded-full cursor-pointer shadow-md bg-gray-400"></span>
+                <span class="dot w-3 h-3 rounded-full cursor-pointer shadow-md bg-gray-400"></span>
+                <span class="dot w-3 h-3 rounded-full cursor-pointer shadow-md active bg-white"></span>
+                <span class="dot w-3 h-3 bg-gray-400 rounded-full cursor-pointer shadow-md"></span>
+                <span class="dot w-3 h-3 bg-gray-400 rounded-full cursor-pointer shadow-md"></span>
+                <span class="dot w-3 h-3 bg-gray-400 rounded-full cursor-pointer shadow-md"></span>
+            </div>
+        </div>
+		
+		<section class="container mx-auto px-4 py-16 text-center">
+            <div class="max-w-4xl mx-auto mb-12">
+                <h2 class="text-4xl font-extrabold text-gray-800 mb-4">Why Choose Robiul Wi-Fi?</h2>
+                <p class="text-gray-700 leading-relaxed text-lg">
+                    We are dedicated to providing the best internet experience in Bangladesh with a focus on speed, reliability, and excellent customer service.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mt-12">
+                <div class="bg-white rounded-3xl p-8 shadow-lg text-center transform transition-transform hover:scale-105">
+                    <div class="text-6xl text-blue-600 mb-6"><i class="fas fa-tachometer-alt"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Ultra-Fast Speed</h3>
+                    <p class="text-gray-600">Enjoy seamless streaming, gaming, and Browse with our high-speed internet plans.</p>
+                </div>
+                <div class="bg-white rounded-3xl p-8 shadow-lg text-center transform transition-transform hover:scale-105">
+                    <div class="text-6xl text-blue-600 mb-6"><i class="fas fa-headset"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">24/7 Customer Support</h3>
+                    <p class="text-gray-600">Our dedicated support team is always here to help you with any issues, day or night.</p>
+                </div>
+                <div class="bg-white rounded-3xl p-8 shadow-lg text-center transform transition-transform hover:scale-105">
+                    <div class="text-6xl text-blue-600 mb-6"><i class="fas fa-dollar-sign"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Affordable Plans</h3>
+                    <p class="text-gray-600">Get the best value for your money with our flexible and competitively priced packages.</p>
+                </div>
+                <div class="bg-white rounded-3xl p-8 shadow-lg text-center transform transition-transform hover:scale-105">
+                    <div class="text-6xl text-blue-600 mb-6"><i class="fas fa-globe"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">IPv4 &amp; IPv6</h3>
+                    <p class="text-gray-600">Both IPv4 &amp; IPv6 supported dedicated network.</p>
+                </div>
+                <div class="bg-white rounded-3xl p-8 shadow-lg text-center transform transition-transform hover:scale-105">
+                    <div class="text-6xl text-blue-600 mb-6"><i class="fas fa-project-diagram"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">FTTH</h3>
+                    <p class="text-gray-600">Fiber optic connection direct to your location.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container mx-auto px-4 py-16 text-center">
+            <div class="max-w-4xl mx-auto mb-12">
+                <h2 class="text-4xl font-extrabold text-gray-800 mb-4">Service Features</h2>
+                <p class="text-gray-700 leading-relaxed text-lg">
+                    Discover what makes our internet service stand out from the rest.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-4 gap-8 mt-12">
+                <div class="bg-white rounded-2xl p-6 shadow-md text-center transform transition-transform hover:scale-105">
+                    <div class="text-5xl text-blue-600 mb-4"><i class="fas fa-clock"></i></div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Instant Support</h3>
+                    <p class="text-gray-500">Quick and responsive assistance when you need it most.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-md text-center transform transition-transform hover:scale-105">
+                    <div class="text-5xl text-blue-600 mb-4"><i class="fas fa-headset"></i></div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">24/7 Support</h3>
+                    <p class="text-gray-500">Our team is always here to help you, day or night.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-md text-center transform transition-transform hover:scale-105">
+                    <div class="text-5xl text-blue-600 mb-4"><i class="fas fa-sync-alt"></i></div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">99.9% Uptime</h3>
+                    <p class="text-gray-500">Enjoy uninterrupted internet with our reliable service.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-md text-center transform transition-transform hover:scale-105">
+                    <div class="text-5xl text-blue-600 mb-4"><i class="fas fa-tools"></i></div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Powerful Live Selfcare</h3>
+                    <p class="text-gray-500">Manage your account and services with ease.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-md text-center transform transition-transform hover:scale-105">
+                    <div class="text-5xl text-blue-600 mb-4"><i class="fas fa-cogs"></i></div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Free Installation</h3>
+                    <p class="text-gray-500">We offer free installation to get you started quickly.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-md text-center transform transition-transform hover:scale-105">
+                    <div class="text-5xl text-blue-600 mb-4"><i class="fas fa-truck"></i></div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Free Relocation</h3>
+                    <p class="text-gray-500">Moving? We'll move your connection at no extra cost.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-md text-center transform transition-transform hover:scale-105">
+                    <div class="text-5xl text-blue-600 mb-4"><i class="fas fa-satellite-dish"></i></div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Dedicated BDIX Speed</h3>
+                    <p class="text-gray-500">Blazing fast local content access with BDIX.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-md text-center transform transition-transform hover:scale-105">
+                    <div class="text-5xl text-blue-600 mb-4"><i class="fas fa-gamepad"></i></div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Low Ping for Gaming</h3>
+                    <p class="text-gray-500">Enjoy lag-free gaming with our optimized network.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="bg-gray-50 py-16">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12 animate-fade-in" style="animation-delay: 0.1s;">
+                    <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4 leading-tight">
+                        Choose Your <span class="text-gradient">Perfect Plan</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                        We offer a variety of high-speed internet packages tailored to fit your needs, from casual Browse to intense gaming and 4K streaming.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="price-card bg-white p-8 rounded-2xl shadow-xl flex flex-col justify-between animate-fade-in" style="animation-delay: 0.3s;">
+                        <div>
+                            <span class="text-blue-600 font-bold text-sm">STANDARD</span>
+                            <h3 class="text-4xl font-extrabold text-gray-900 my-4">
+                                700 <span class="text-xl font-normal text-gray-500">BDT/Month</span>
+                            </h3>
+                            <p class="text-gray-500">
+                                Perfect for small families and general home use.
+                            </p>
+                            <ul class="mt-6 space-y-4 text-gray-600">
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-blue-500 mr-3"></i>
+                                    <span class="font-semibold text-lg">32 Mbps</span>
+                                    <span>- Unlimited</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-blue-500 mr-3"></i>
+                                    <span>High-speed Browse</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-blue-500 mr-3"></i>
+                                    <span>HD video streaming</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-blue-500 mr-3"></i>
+                                    <span>24/7 customer support</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="mt-8">
+                            <a href="contact.html" class="block text-center bg-blue-600 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-700 transition-colors duration-300">
+                                Subscribe Now
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="price-card bg-blue-600 text-white p-8 rounded-2xl shadow-xl transform scale-105 relative z-10 animate-fade-in" style="animation-delay: 0.5s;">
+                        <span class="absolute top-0 right-0 mt-4 mr-4 bg-yellow-400 text-gray-900 text-xs font-bold px-3 py-1 rounded-full">MOST POPULAR</span>
+                        <div>
+                            <span class="font-bold text-sm text-blue-200">DELUXE</span>
+                            <h3 class="text-4xl font-extrabold my-4">
+                                800 <span class="text-xl font-normal text-blue-200">BDT/Month</span>
+                            </h3>
+                            <p class="text-blue-100">
+                                The best value for gaming and streaming enthusiasts.
+                            </p>
+                            <ul class="mt-6 space-y-4 text-blue-100">
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-white mr-3"></i>
+                                    <span class="font-semibold text-lg">42 Mbps</span>
+                                    <span>- Unlimited</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-white mr-3"></i>
+                                    <span>Lag-free online gaming</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-white mr-3"></i>
+                                    <span>Seamless HD &amp; 4K streaming</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-white mr-3"></i>
+                                    <span>Priority customer support</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="mt-8">
+                            <a href="contact.html" class="block text-center bg-white text-blue-600 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition-colors duration-300">
+                                Subscribe Now
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="price-card bg-white p-8 rounded-2xl shadow-xl flex flex-col justify-between animate-fade-in" style="animation-delay: 0.7s;">
+                        <div>
+                            <span class="text-blue-600 font-bold text-sm">PREMIUM</span>
+                            <h3 class="text-4xl font-extrabold text-gray-900 my-4">
+                                1200 <span class="text-xl font-normal text-gray-500">BDT/Month</span>
+                            </h3>
+                            <p class="text-gray-500">
+                                Ultimate speeds for businesses and heavy users.
+                            </p>
+                            <ul class="mt-6 space-y-4 text-gray-600">
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-blue-500 mr-3"></i>
+                                    <span class="font-semibold text-lg">50 Mbps</span>
+                                    <span>- Unlimited</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-blue-500 mr-3"></i>
+                                    <span>Multiple devices supported</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-blue-500 mr-3"></i>
+                                    <span>Ultra-low latency for gaming</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-blue-500 mr-3"></i>
+                                    <span>Dedicated BDIX speed</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="mt-8">
+                            <a href="contact.html" class="block text-center bg-blue-600 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-700 transition-colors duration-300">
+                                Subscribe Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+   <section class="container mx-auto px-4 py-16 text-center" id="bdixsite">
+            <div class="max-w-4xl mx-auto mb-12">
+                <h2 class="text-4xl font-extrabold text-gray-800 mb-4">Enjoy Our Most Popular Media Servers</h2>
+                <p class="text-gray-700 leading-relaxed text-lg">
+                    Access a variety of high-speed local content with our dedicated BDIX servers.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                
+                <a href="http://10.16.100.244" class="block bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 text-center">
+                    <i class="fas fa-folder-open text-6xl text-yellow-500 mb-4"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">ICC FTP SERVER</h3>
+                    <p class="text-gray-600 text-sm">
+                        Exploring Contents in ICC FTP SERVER With Unlimited Speed.
+                    </p>
+                </a>
+
+                <a href="http://10.16.100.244" class="block bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 text-center">
+                    <i class="fas fa-play-circle text-6xl text-green-500 mb-4"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">ICC FTP SERVER</h3>
+                    <p class="text-gray-600 text-sm">
+                        Media Streaming Server in ICC FTP SERVER With Unlimited Speed.
+                    </p>
+                </a>
+
+                <a href="http://10.16.100.244" class="block bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 text-center">
+                    <i class="fas fa-cloud-download-alt text-6xl text-gray-500 mb-4"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">ICC FTP SERVER</h3>
+                    <p class="text-gray-600 text-sm">
+                        Exploring Contents in ICC FTP SERVER With Unlimited Speed.
+                    </p>
+                </a>
+                
+                <a href="http://discoveryftp.net/" class="block bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 text-center">
+                    <i class="fas fa-folder-open text-6xl text-yellow-500 mb-4"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Discovery CDN</h3>
+                    <p class="text-gray-600 text-sm">
+                        Exploring Contents in RWF BD Own CDN Server With Unlimited Speed.
+                    </p>
+                </a>
+                
+                <a href="http://10.16.100.244" class="block bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 text-center">
+                    <i class="fas fa-cloud-upload-alt text-6xl text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">CLOUD CDN</h3>
+                    <p class="text-gray-600 text-sm">
+                        Exploring Contents in RWF BD Own CLOUD CDN server With Unlimited Speed.
+                    </p>
+                </a>
+
+                <a href="https://www.torrentbd.net/" class="block bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 text-center">
+                    <i class="fas fa-magnet text-6xl text-green-700 mb-4"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">TorrentBD</h3>
+                    <p class="text-gray-600 text-sm">
+                        TorrentBD is the leading Private Torrent Tracker in Bangladesh With Unlimited Speed.
+                    </p>
+                </a>
+            </div>
+        </section>
+
+        <section class="container mx-auto px-4 py-16">
+            <h2 class="text-4xl font-extrabold text-gray-800 mb-12 text-center">Frequently Asked Questions</h2>
+            <div class="max-w-4xl mx-auto space-y-4">
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <button class="w-full text-left p-6 flex justify-between items-center focus:outline-none transition-colors duration-300" onclick="toggleFaq('faq1', 'arrow1')">
+                        <span class="text-lg font-semibold text-gray-800">What to do if Link is Down?</span>
+                        <svg id="arrow1" class="h-6 w-6 text-gray-500 transform transition-transform duration-300 rotate-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div id="faq1" class="hidden p-6 border-t border-gray-200">
+                        <p class="text-gray-600">First, please check your router and power supply. If the problem persists, contact our 24/7 support team immediately.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <button class="w-full text-left p-6 flex justify-between items-center focus:outline-none transition-colors duration-300" onclick="toggleFaq('faq2', 'arrow2')">
+                        <span class="text-lg font-semibold text-gray-800">How to fix Packet loss/high latency?</span>
+                        <svg id="arrow2" class="h-6 w-6 text-gray-500 transform transition-transform duration-300 rotate-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div id="faq2" class="hidden p-6 border-t border-gray-200">
+                        <p class="text-gray-600">High latency can be caused by a variety of factors. Try restarting your router and checking your connection with a wired cable. If the issue remains, contact our technical support for a detailed check-up.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <button class="w-full text-left p-6 flex justify-between items-center focus:outline-none transition-colors duration-300" onclick="toggleFaq('faq3', 'arrow3')">
+                        <span class="text-lg font-semibold text-gray-800">Why can't I use Proper Bandwidth?</span>
+                        <svg id="arrow3" class="h-6 w-6 text-gray-500 transform transition-transform duration-300 rotate-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div id="faq3" class="hidden p-6 border-t border-gray-200">
+                        <p class="text-gray-600">Bandwidth can be affected by the number of devices connected, network congestion, and the type of content you are accessing. Please ensure your plan supports your usage needs.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <button class="w-full text-left p-6 flex justify-between items-center focus:outline-none transition-colors duration-300" onclick="toggleFaq('faq4', 'arrow4')">
+                        <span class="text-lg font-semibold text-gray-800">How to Pay my Internet Bill?</span>
+                        <svg id="arrow4" class="h-6 w-6 text-gray-500 transform transition-transform duration-300 rotate-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div id="faq4" class="hidden p-6 border-t border-gray-200">
+                        <p class="text-gray-600">You can pay your bill online through our client portal, or visit one of our payment centers. We accept various digital payment methods.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container mx-auto px-4 py-16 text-center">
+            <div class="max-w-4xl mx-auto mb-12">
+                <h2 class="text-4xl font-extrabold text-gray-800 mb-4">What Our Customers Say</h2>
+                <p class="text-gray-700 leading-relaxed text-lg">
+                    Don't just take our word for it. Hear from our satisfied customers.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-3xl p-8 shadow-lg">
+                    <p class="text-gray-700 mb-4 italic">
+                        "Sarker Net has been a game-changer for my family. The speed is consistently fast, and we never have to worry about buffering. The BDIX services are a huge bonus!"
+                    </p>
+                    <div class="flex items-center justify-center">
+                        <img src="https://placehold.co/60x60/a0aec0/ffffff?text=U1" alt="User 1" class="rounded-full w-12 h-12 mr-4">
+                        <div>
+                            <p class="font-bold text-gray-800">LAMIYA ISLAM</p>
+                            <p class="text-sm text-gray-500">Home User</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl p-8 shadow-lg">
+                    <p class="text-gray-700 mb-4 italic">
+                        "As a small business owner, reliable internet is crucial. Sarker Net has provided us with an incredibly stable connection and their support is top-notch. Highly recommended!"
+                    </p>
+                    <div class="flex items-center justify-center">
+                        <img src="https://placehold.co/60x60/a0aec0/ffffff?text=U2" alt="User 2" class="rounded-full w-12 h-12 mr-4">
+                        <div>
+                            <p class="font-bold text-gray-800">AKTAR HOSEN</p>
+                            <p class="text-sm text-gray-500">Business Owner</p>
+                        </div>
+                    </div>
+                </div>
+                                
+                <div class="bg-white rounded-3xl p-8 shadow-lg">
+                    <p class="text-gray-700 mb-4 italic">
+                        "The installation process was quick and professional. The internet speed is exactly as promised, and I haven't had a single issue since. Great service!"
+                    </p>
+                    <div class="flex items-center justify-center">
+                        <img src="https://placehold.co/60x60/a0aec0/ffffff?text=U3" alt="User 3" class="rounded-full w-12 h-12 mr-4">
+                        <div>
+                            <p class="font-bold text-gray-800">Sarah ISLAM</p>
+                            <p class="text-sm text-gray-500">Student</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl p-8 shadow-lg">
+                    <p class="text-gray-700 mb-4 italic">
+                        "I'm a big fan of online gaming, and Robiul Wi-Fi's low latency and stable connection have made a huge difference. I can now play without any lag. Thank a lot!"
+                    </p>
+                    <div class="flex items-center justify-center">
+                        <img src="https://placehold.co/60x60/a0aec0/ffffff?text=U4" alt="User 4" class="rounded-full w-12 h-12 mr-4">
+                        <div>
+                            <p class="font-bold text-gray-800">Abir Khan</p>
+                            <p class="text-sm text-gray-500">Gamer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center md:text-left">
+                
+                <div>
+                    <a href="/" class="flex items-center space-x-2 justify-center md:justify-start mb-4">
+                        <img src="robiulwifi.jpg" alt="Robiul Wi-Fi Logo" style="width: 130px; height: 70px;">
+                        <span class="text-2xl font-bold">Robiul Wi-Fi</span>
+                    </a>
+                    <p class="text-gray-400 text-sm">
+                        Providing high-speed internet and reliable connectivity to our community.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4 text-white">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="/" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Home</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Services</a></li>
+                        <li><a href="package.html" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Packages</a></li>
+                        <li><a href="https://care.nahidnet.com/customer/login/" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Customer Corner</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4 text-white">Contact Info</h3>
+                    <address class="text-gray-400 not-italic space-y-2">
+                        <p><i class="fas fa-map-marker-alt mr-2"></i> Shibpur Bazar, Enayetpur, Sirajganj, Bangladesh</p>
+                        <p><a href="tel:09639161271" class="hover:text-blue-400"><i class="fas fa-phone mr-2"></i> +880176336550 (Support)</a></p>
+                        <p><a href="mailto:support@robiulwifi.com" class="hover:text-blue-400"><i class="fas fa-envelope mr-2"></i> support@robiulwifi.com</a></p>
+                    </address>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4 text-white">Follow Us &amp; Visitors</h3>
+                    <div class="flex space-x-4 justify-center md:justify-start mb-4">
+                        <a href="https://www.facebook.com/robiulwifi.ISP/" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">
+                            <i class="fab fa-facebook-f text-2xl"></i>
+                        </a>
+                        <a href="https://x.com/robiulwifi" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">
+                            <i class="fab fa-twitter text-2xl"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@robiulwifi" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">
+                            <i class="fab fa-youtube text-2xl"></i>
+                        </a>
+                        <a href="robiulwifi" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">
+                            <i class="fab fa-linkedin-in text-2xl"></i>
+                        </a>
+                        <a href="https://www.instagram.com/robiulwifi.bd/" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">
+                            <i class="fab fa-instagram text-2xl"></i>
+
+                        </a>
+                    </div>
+                    <!-- Visitor Counters -->
+                    <div class="mt-4 text-sm text-gray-400 space-y-2">
+                        <p class="text-white font-bold mb-2">Visitors:</p>
+                        <!-- Smallcounter.com counter -->
+                        <div class="flex items-center space-x-2">
+                            <a href="https://smallcounter.com/cc_stats/1672312989/" target="_blank"><img src="https://smallcounter.com/online/ccc.php?id=1672312989" alt="free stats" width="18" height="21" border="0"></a>
+                            <!--p>Smallcounter.com</p-->
+                        </div>
+                        <!-- Hits.sh counter -->
+                        <div class="flex items-center space-x-2">
+                            <a href="https://hits.sh/sarkernet.com/"><img alt="Hits" src="https://hits.sh/sarkernet.com.svg?view=today-total&amp;style=for-the-badge&amp;logo=livewire"></a>
+                            <!--p>Hits.sh</p-->
+                        </div>
+						  <!-- Hits.sh counter -->
+                        <div class="flex items-center space-x-2">
+						<img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fsarkernet.com%2F&amp;label=Visitor&amp;icon=graph-up-arrow&amp;color=%23d63384&amp;message=&amp;style=for-the-badge&amp;tz=UTC">
+                            <!--p>hitscounter.dev</p-->
+                        </div>
+						 </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-500 text-sm">© <span id="year">2025</span> Robiul Wi-Fi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <button id="scrollToTopBtn" class="scroll-to-top bg-blue-600 text-white p-3 rounded-full shadow-lg hover:bg-blue-700">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- পপআপ নোটিশের জন্য HTML -->
+    <div id="popup-notice" class="popup-notice">
+        <div class="popup-content">
+            <button id="close-popup" class="close-popup">×</button>
+            <h4 class="font-bold text-2xl mb-4 text-red-600">গুরুত্বপূর্ণ নোটিশ</h4>
+            <p class="text-gray-700 leading-relaxed">প্রিয় গ্রাহক, আপনার ইন্টারনেট সংযোগ অপরিচিত বা একাধিক ব্যক্তিকে ব্যবহার করতে দেবেন না। কারণ, যেকোনো অবৈধ কার্যকলাপের জন্য আপনি দায়ী থাকবেন এবং যদি দুই বা ততোধিক ব্যবহারকারী একসাথে আপনার ইন্টারনেট সংযোগ ব্যবহার করেন, তাহলে আপনি সঠিক পরিমাণে ইন্টারনেট গতি পাবেন না। অতএব, ইন্টারনেট শেয়ারিং থেকে বিরত থাকুন এবং নিরবচ্ছিন্ন ইন্টারনেট সংযোগ পেতে, প্রতি মাসে নির্দিষ্ট তারিখের আগে আপনার মাসিক বিল পরিশোধ করতে ভুলবেন না। ধন্যবাদ, সরকার নেট।</p>
+        </div>
+    </div>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile menu toggle
+            const menuToggle = document.getElementById('menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (menuToggle && mobileMenu) {
+                menuToggle.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+
+            // Slider functionality
+            const slides = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.dot');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const slideCount = slides.length;
+            let currentSlide = 0;
+            let autoSlideInterval;
+
+            // Function to show a specific slide
+            const showSlide = (index) => {
+                // Wrap around logic
+                if (index >= slideCount) {
+                    index = 0;
+                } else if (index < 0) {
+                    index = slideCount - 1;
+                }
+                
+                // Hide all slides and remove 'active' class from dots
+                slides.forEach(slide => slide.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active', 'bg-white'));
+                dots.forEach(dot => dot.classList.add('bg-gray-400'));
+
+                // Show the current slide and add 'active' class to its dot
+                slides[index].classList.add('active');
+                dots[index].classList.add('active', 'bg-white');
+                dots[index].classList.remove('bg-gray-400');
+                
+                currentSlide = index;
+            };
+
+            // Event listeners for the navigation buttons
+            if (nextBtn) {
+                nextBtn.addEventListener('click', () => {
+                    showSlide(currentSlide + 1);
+                    resetAutoSlide();
+                });
+            }
+
+            if (prevBtn) {
+                prevBtn.addEventListener('click', () => {
+                    showSlide(currentSlide - 1);
+                    resetAutoSlide();
+                });
+            }
+
+            // Event listeners for the navigation dots
+            if (dots) {
+                dots.forEach((dot, index) => {
+                    dot.addEventListener('click', () => {
+                        showSlide(index);
+                        resetAutoSlide();
+                    });
+                });
+            }
+
+            // Auto-slide functionality
+            const autoSlide = () => {
+                autoSlideInterval = setInterval(() => {
+                    showSlide(currentSlide + 1);
+                }, 5000); // Change slide every 5 seconds
+            };
+
+            // Function to reset the auto-slide timer
+            const resetAutoSlide = () => {
+                clearInterval(autoSlideInterval);
+                autoSlide();
+            };
+
+            // Initialize the slider on page load
+            if (slides.length > 0) {
+                showSlide(currentSlide);
+                autoSlide();
+            }
+
+            // Scroll to Top button functionality
+            const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+            if (scrollToTopBtn) {
+                window.addEventListener('scroll', () => {
+                    if (window.scrollY > 300) {
+                        scrollToTopBtn.classList.add('show');
+                    } else {
+                        scrollToTopBtn.classList.remove('show');
+                    }
+                });
+
+                scrollToTopBtn.addEventListener('click', () => {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                });
+            }
+            
+            // Set current year in the footer
+            const yearSpan = document.getElementById('year');
+            if (yearSpan) {
+                yearSpan.textContent = new Date().getFullYear();
+            }
+
+            // FAQ toggle functionality
+            window.toggleFaq = (id, arrowId) => {
+                const content = document.getElementById(id);
+                const arrow = document.getElementById(arrowId);
+                content.classList.toggle('hidden');
+                arrow.classList.toggle('rotate-180');
+            };
+  
+    // পপআপ নোটিশ কার্যকারিতা
+            const popupNotice = document.getElementById('popup-notice');
+            const closePopupBtn = document.getElementById('close-popup');
+
+            if (popupNotice && closePopupBtn) {
+                // চেক করুন ব্যবহারকারী আগে পপআপটি বন্ধ করেছে কি না
+                const hasDismissed = localStorage.getItem('popupNoticeDismissed');
+                if (!hasDismissed) {
+                    // ২ সেকেন্ড পর পপআপটি দেখান
+                    setTimeout(() => {
+                        popupNotice.classList.add('show');
+                    }, 2000);
+                }
+
+                closePopupBtn.addEventListener('click', () => {
+                    popupNotice.classList.remove('show');
+                    // লোকাল স্টোরেজে সেভ করুন যে ব্যবহারকারী পপআপটি দেখেছে
+                    localStorage.setItem('popupNoticeDismissed', 'true');
+                });
+            }
+        });
+    </script>
+
+</body></html>
